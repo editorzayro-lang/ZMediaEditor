@@ -1,0 +1,6 @@
+faster-whisper>=1.0.3
+opencv-python-headless>=4.9.0
+numpy>=1.26.0
+onnxruntime>=1.18.0
+mediapipe>=0.10.14
+ffmpeg-python>=0.2.0
